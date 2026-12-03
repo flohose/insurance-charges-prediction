@@ -36,10 +36,10 @@ The first script cleans the data. The second trains the models and saves the res
 
 ## What's in here
 
-    Data/       the raw data and the cleaned version (insurance_clean.csv)
-    Src/        01_prepare_data.py and 02_train_models.py
-    results/    model_results.csv: scores for every model
-    figures/    charts of the data and the results
+    Data:the raw data and the cleaned version (insurance_clean.csv)
+    Src: 01_prepare_data.py and 02_train_models.py
+    results: model_results.csv: scores for every model
+    figures: charts of the data and the results
 
 ## Results
 
