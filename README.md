@@ -57,15 +57,9 @@ The random forest won on every measure. It explains about 86% of the variation i
 
 **Costs are lopsided.** Most people pay under about $15,000 a year. A small group pays far more, up to about $63,770, which gives the chart a long tail to the right.
 
-![Distribution of charges](figures/charges_distribution.png)
-
 **The model gets most people right, but it misses some by a lot.** Most predictions land close to the actual cost. The biggest misses are people who actually paid between about $15,000 and $35,000 but were predicted much lower. Those large misses are why RMSE, which punishes big errors more, is higher than MAE.
 
-![Predicted vs. actual charges](figures/fig1_predicted_vs_actual.png)
-
 **Smoking matters more than anything else.** Smoking alone accounts for 61% of the model's feature importance. BMI adds 21% and age adds 14%, so together these three make up about 96%.
-
-![Feature importance](figures/fig2_feature_importance.png)
 
 ## How I did it
 
