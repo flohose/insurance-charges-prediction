@@ -20,10 +20,8 @@ df = pd.get_dummies(df, columns=['sex', 'smoker', 'region'], drop_first=True, dt
 print(df.head())
 print(df.shape)
 
-# AI-generated (Claude): histogram code
 # AI note: parts of this script were written with help from Claude (AI).
 # I understand every line and can explain it.
-
 ##Histogram of charges
 plt.hist(df['charges'], bins=40)
 plt.xlabel('Yearly medical charges ($)')
